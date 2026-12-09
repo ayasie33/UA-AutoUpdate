@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-08T03:57:18Z",
+  "updated": "2026-12-09T04:22:33Z",
   "versions": {
    "chrome": 159,
-   "firefox": 161
+   "firefox": 162
   }
  },
  "categories": [
@@ -160,14 +160,18 @@
      "title": "Terbaru · Android",
      "items": [
       {
-       "label": "Firefox 161",
-       "ua": "Mozilla/5.0 (Android 15; Mobile; rv:161.0) Gecko/161.0 Firefox/161.0"
+       "label": "Firefox 162",
+       "ua": "Mozilla/5.0 (Android 15; Mobile; rv:162.0) Gecko/162.0 Firefox/162.0"
       }
      ]
     },
     {
      "title": "Riwayat · Android",
      "items": [
+      {
+       "label": "Firefox 161",
+       "ua": "Mozilla/5.0 (Android 15; Mobile; rv:161.0) Gecko/161.0 Firefox/161.0"
+      },
       {
        "label": "Firefox 160",
        "ua": "Mozilla/5.0 (Android 15; Mobile; rv:160.0) Gecko/160.0 Firefox/160.0"
@@ -199,10 +203,6 @@
       {
        "label": "Firefox 153",
        "ua": "Mozilla/5.0 (Android 15; Mobile; rv:153.0) Gecko/153.0 Firefox/153.0"
-      },
-      {
-       "label": "Firefox 152",
-       "ua": "Mozilla/5.0 (Android 15; Mobile; rv:152.0) Gecko/152.0 Firefox/152.0"
       }
      ]
     }
@@ -218,8 +218,8 @@
      "title": "Terbaru · Windows",
      "items": [
       {
-       "label": "Firefox 161",
-       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0"
+       "label": "Firefox 162",
+       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
       }
      ]
     },
@@ -227,8 +227,8 @@
      "title": "Terbaru · Linux",
      "items": [
       {
-       "label": "Firefox 161",
-       "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+       "label": "Firefox 162",
+       "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
       }
      ]
     },
@@ -236,14 +236,18 @@
      "title": "Terbaru · Ubuntu",
      "items": [
       {
-       "label": "Firefox 161",
-       "ua": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+       "label": "Firefox 162",
+       "ua": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
       }
      ]
     },
     {
      "title": "Riwayat · Windows",
      "items": [
+      {
+       "label": "Firefox 161",
+       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0"
+      },
       {
        "label": "Firefox 160",
        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0"
@@ -275,10 +279,6 @@
       {
        "label": "Firefox 153",
        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0"
-      },
-      {
-       "label": "Firefox 152",
-       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0"
       }
      ]
     }
@@ -406,14 +406,18 @@
      "title": "Terbaru · Firefox",
      "items": [
       {
-       "label": "Firefox 161",
-       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:161.0) Gecko/20100101 Firefox/161.0"
+       "label": "Firefox 162",
+       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:162.0) Gecko/20100101 Firefox/162.0"
       }
      ]
     },
     {
      "title": "Riwayat · Firefox",
      "items": [
+      {
+       "label": "Firefox 161",
+       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:161.0) Gecko/20100101 Firefox/161.0"
+      },
       {
        "label": "Firefox 160",
        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:160.0) Gecko/20100101 Firefox/160.0"
@@ -445,10 +449,6 @@
       {
        "label": "Firefox 153",
        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:153.0) Gecko/20100101 Firefox/153.0"
-      },
-      {
-       "label": "Firefox 152",
-       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:152.0) Gecko/20100101 Firefox/152.0"
       }
      ]
     }
@@ -522,14 +522,18 @@
      "title": "Terbaru · iPhone",
      "items": [
       {
-       "label": "Firefox iOS 161",
-       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/161.0 Mobile/15E148 Safari/605.1.15"
+       "label": "Firefox iOS 162",
+       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/162.0 Mobile/15E148 Safari/605.1.15"
       }
      ]
     },
     {
      "title": "Riwayat · iPhone",
      "items": [
+      {
+       "label": "Firefox iOS 161",
+       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/161.0 Mobile/15E148 Safari/605.1.15"
+      },
       {
        "label": "Firefox iOS 160",
        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/160.0 Mobile/15E148 Safari/605.1.15"
@@ -561,10 +565,6 @@
       {
        "label": "Firefox iOS 153",
        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/153.0 Mobile/15E148 Safari/605.1.15"
-      },
-      {
-       "label": "Firefox iOS 152",
-       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/152.0 Mobile/15E148 Safari/605.1.15"
       }
      ]
     }
