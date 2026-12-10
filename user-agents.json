@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2026-12-09T04:22:33Z",
+  "updated": "2026-12-10T04:42:23Z",
   "versions": {
-   "chrome": 159,
+   "chrome": 160,
    "firefox": 162
   }
  },
@@ -17,8 +17,8 @@
      "title": "Terbaru · Android",
      "items": [
       {
-       "label": "Chrome 159",
-       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+       "label": "Chrome 160",
+       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Mobile Safari/537.36"
       }
      ]
     },
@@ -26,14 +26,18 @@
      "title": "Terbaru · Android Tablet",
      "items": [
       {
-       "label": "Chrome 159",
-       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+       "label": "Chrome 160",
+       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36"
       }
      ]
     },
     {
      "title": "Riwayat · Android",
      "items": [
+      {
+       "label": "Chrome 159",
+       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
+      },
       {
        "label": "Chrome 158",
        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
@@ -65,10 +69,6 @@
       {
        "label": "Chrome 151",
        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36"
-      },
-      {
-       "label": "Chrome 150",
-       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Mobile Safari/537.36"
       }
      ]
     }
@@ -84,8 +84,8 @@
      "title": "Terbaru · Windows",
      "items": [
       {
-       "label": "Chrome 159",
-       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+       "label": "Chrome 160",
+       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36"
       }
      ]
     },
@@ -93,8 +93,8 @@
      "title": "Terbaru · Linux",
      "items": [
       {
-       "label": "Chrome 159",
-       "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+       "label": "Chrome 160",
+       "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36"
       }
      ]
     },
@@ -102,14 +102,18 @@
      "title": "Terbaru · ChromeOS",
      "items": [
       {
-       "label": "Chrome 159",
-       "ua": "Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+       "label": "Chrome 160",
+       "ua": "Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36"
       }
      ]
     },
     {
      "title": "Riwayat · Windows",
      "items": [
+      {
+       "label": "Chrome 159",
+       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      },
       {
        "label": "Chrome 158",
        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
@@ -141,10 +145,6 @@
       {
        "label": "Chrome 151",
        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
-      },
-      {
-       "label": "Chrome 150",
-       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
       }
      ]
     }
@@ -356,14 +356,18 @@
      "title": "Terbaru · Chrome",
      "items": [
       {
-       "label": "Chrome 159",
-       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+       "label": "Chrome 160",
+       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36"
       }
      ]
     },
     {
      "title": "Riwayat · Chrome",
      "items": [
+      {
+       "label": "Chrome 159",
+       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      },
       {
        "label": "Chrome 158",
        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
@@ -395,10 +399,6 @@
       {
        "label": "Chrome 151",
        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
-      },
-      {
-       "label": "Chrome 150",
-       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
       }
      ]
     },
@@ -464,14 +464,18 @@
      "title": "Terbaru · iPhone",
      "items": [
       {
-       "label": "Chrome iOS 159",
-       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/159.0.0.0 Mobile/15E148 Safari/604.1"
+       "label": "Chrome iOS 160",
+       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/160.0.0.0 Mobile/15E148 Safari/604.1"
       }
      ]
     },
     {
      "title": "Riwayat · iPhone",
      "items": [
+      {
+       "label": "Chrome iOS 159",
+       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/159.0.0.0 Mobile/15E148 Safari/604.1"
+      },
       {
        "label": "Chrome iOS 158",
        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.0.0 Mobile/15E148 Safari/604.1"
@@ -503,10 +507,6 @@
       {
        "label": "Chrome iOS 151",
        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/151.0.0.0 Mobile/15E148 Safari/604.1"
-      },
-      {
-       "label": "Chrome iOS 150",
-       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/150.0.0.0 Mobile/15E148 Safari/604.1"
       }
      ]
     }
@@ -580,8 +580,8 @@
      "title": "Terbaru · Windows",
      "items": [
       {
-       "label": "Edge 159",
-       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+       "label": "Edge 160",
+       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36 Edg/160.0.0.0"
       }
      ]
     },
@@ -589,8 +589,8 @@
      "title": "Terbaru · Android",
      "items": [
       {
-       "label": "Edge 159",
-       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36 EdgA/159.0.0.0"
+       "label": "Edge 160",
+       "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Mobile Safari/537.36 EdgA/160.0.0.0"
       }
      ]
     },
@@ -598,14 +598,18 @@
      "title": "Terbaru · iPhone",
      "items": [
       {
-       "label": "Edge 159",
-       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 EdgiOS/159.0.0.0 Mobile/15E148 Safari/605.1.15"
+       "label": "Edge 160",
+       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 EdgiOS/160.0.0.0 Mobile/15E148 Safari/605.1.15"
       }
      ]
     },
     {
      "title": "Riwayat · Windows",
      "items": [
+      {
+       "label": "Edge 159",
+       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+      },
       {
        "label": "Edge 158",
        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
@@ -637,10 +641,6 @@
       {
        "label": "Edge 151",
        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.0.0.0"
-      },
-      {
-       "label": "Edge 150",
-       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0"
       }
      ]
     }
